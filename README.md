@@ -1,6 +1,6 @@
 # design-app-releases
 
-Releases of Knot: installers and update feeds for Mac, Windows, Linux and Android.
+Releases of Fusion: installers and update feeds for Mac, Windows, Linux and Android.
 
 Website: https://dinesh4720.github.io/design-app-releases/
 
